@@ -1,8 +1,8 @@
 # App Usage Monitoring Privacy Policy
 
-Effective December 8, 2026 · Developer Htein Lynn Aung · Android package com.hteinlynnaung.appusagemonitoring
+Effective December 19, 2026 · Developer Htein Lynn Aung · Android package com.hteinlynnaung.appusagemonitoring
 
-App Usage Monitoring tracks time and applies limits for Android apps you choose. The app processes monitoring data on your device and does not send it to the developer or third parties. The app has no account, advertising, analytics, or cloud sync.
+App Usage Monitoring tracks time and applies limits for Android apps you choose. The app processes monitoring data on your device. Usage monitoring works offline without an account or cloud sync.
 
 ## App selection and Usage Access
 
@@ -20,11 +20,17 @@ Limit notifications use a generic message when Android hides sensitive content o
 
 The app uses Android’s private app storage for your selected apps, limits, usage sessions, daily totals, alarm history, settings, consent choices, and recent tracking state used to recognize app transitions and avoid duplicate records. Saved usage and alarm history is kept until you clear it or remove the app. The app excludes this data from Android cloud backup and device-to-device transfer.
 
+## Advertising
+
+Android builds with advertising enabled use Google AdMob to show non-personalized banner ads. Google’s SDK can receive IP addresses, interactions with ads or the app, diagnostics, and device or account identifiers such as the Android advertising ID. Google uses this information for ad delivery, measurement, and fraud prevention. An IP address may be used to estimate general location. Monitored app selections, usage events and history, timer settings, and accessibility events stay on your device.
+
+Google presents ad consent choices where applicable. To review or change those choices, use **Settings → About → Ad privacy choices** when it is available. [How Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites)
+
 ## Your data and permission controls
 
 Pause background monitoring in Settings or from its notification to stop background usage checks and their alarms. While Usage Access remains granted, the app can still read Android’s available usage events when you open it or resume monitoring, including events recorded during the pause. To stop Usage Access reads, revoke the permission in Android settings. Manage Auto exit and its accessibility permission separately.
 
-In Settings → Data management, **Clear history before today** removes older usage sessions, daily totals, and alarm history while keeping today’s totals and your app selections and limits. **Delete all data** clears the app’s local records, selections, settings, and consent choices, stops monitoring, and releases its saved access to chosen audio files. Uninstalling removes the app’s local storage. These actions leave Android’s own usage records and the original audio files in place.
+In Settings → Data management, **Clear history before today** removes older usage sessions, daily totals, and alarm history while keeping today’s totals and your app selections and limits. **Delete all data** clears the app’s local monitoring records, selections, settings, and monitoring consent choices, stops monitoring, and releases its saved access to chosen audio files. Ad privacy choices are managed separately. Uninstalling removes the app’s local storage. These actions leave Android’s own usage records and the original audio files in place.
 
 ## Feedback and contact
 
